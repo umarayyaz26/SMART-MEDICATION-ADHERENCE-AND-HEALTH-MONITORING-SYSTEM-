@@ -182,5 +182,6 @@ This project is for educational purposes as part of a Health Informatics course.
 
 ## Author
 
-Developed for Media Management project at TH Deggendorf.
+Developed for Media Management project at THD Deggendorf.
+
 
